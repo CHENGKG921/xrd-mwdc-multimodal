@@ -1,0 +1,8 @@
+tensorflow
+torch
+pymatgen
+numpy
+pandas
+scikit-learn
+matplotlib
+openpyxl
