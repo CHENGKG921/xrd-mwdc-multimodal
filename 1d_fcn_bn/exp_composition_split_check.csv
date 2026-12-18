@@ -1,0 +1,6 @@
+﻿formula,n,in_train,in_val,in_test,splits
+NaAlSi3O8,2,1,1,0,train+val
+Al2Mo3O12,2,1,0,1,train+test
+CaSiO3,2,1,1,0,train+val
+CaAl2Si2O8,2,0,1,1,val+test
+Ca3P2O8,2,1,0,1,train+test
