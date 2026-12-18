@@ -10,7 +10,7 @@ Code and data accompanying the manuscript
 
 | Path | Contents |
 |---|---|
-| `Supplementary_Data.xlsx` | Curated dataset: 506 entries with the literature dielectric constant, Materials Project ID, composition vector, crystal cell parameters and the train/validation/test split (see the `README` sheet inside) |
+| `Supplementary_Data.xlsx` | Curated dataset. Three subsets matching the split used in the paper (seed 42): `Training` (354 rows), `Validation` (76) and `Test` (76), each with Sample_ID, Formula, Materials_Project_ID, Dielectric_constant and the cell parameters a, b, c (A), alpha, beta, gamma (deg), volume (A^3). `Composition`: 118 element fractions for all 506 entries (sum to 1). `XRD_simulation_parameters`: settings used to simulate the patterns. |
 | `1d_fcn_bn/` | 1D FCN + batch-normalisation multimodal main model, ablations, baselines, robustness/Shapley/duplicate/cross-validation analyses |
 | `2d_cnn_bar/` | 30x30 bar-chart 2D CNN (concat / gate / attention, ablations, Optuna tuning) |
 | `2d_cnn_curve/` | 128x256 continuous-curve 2D CNN and the XRD pattern generator |
