@@ -1,0 +1,13 @@
+CGCNN 对齐切分重跑 —— 配置记录
+数据集            : 506 个 CIF (data/mydata)
+切分              : 354/76/76  (70:15:15, seed 42, 与主模型同索引)
+损失函数          : L1Loss (MAE)
+优化器            : Adam  lr=0.001  weight_decay=0.0
+epochs            : 50 (取 val MAE 最优, 第 19 轮)
+batch size        : 32
+网络              : n_conv=3  atom_fea_len=64  h_fea_len=128  n_h=1
+参数量            : 80,833
+最大邻居数/截断半径: 12 / 8.0 A (CIFData 默认)
+目标归一化        : 仅用训练集统计量 (mean=16.3649, std=12.1009)
+超参调优          : 无（沿用论文/Lee 原文设定，未针对测试集调优）
+测试集结果        : R2=0.8017  MAE=3.348  RMSE=5.211
